@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
 <title id="title">Viet-Linh (Marco) Le-Viet · Full-Stack Developer</title>
-<desc id="desc">I build React Native apps, ExpressJS services, data crawlers &amp; scrapers, Next.js platforms, Chromium extensions, fluid Reanimated UIs, BLE-connected products, AI-powered tools.</desc>
+<desc id="desc">I build React Native &amp; Expo apps, on-device ML features, BLE-connected products, mobile release pipelines, fluid Reanimated UIs, Next.js platforms, Node.js &amp; FastAPI services, data crawlers &amp; pipelines.</desc>
 <style>
 text{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,ui-monospace,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
 .w{opacity:0;animation:tick 20.8s infinite both}
@@ -99,14 +99,14 @@ text{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,ui-monospace,Menlo,Co
 <text y="162" font-size="54" font-weight="800" letter-spacing="-2.2" fill="#F8FAFC">Viet-Linh (Marco) Le-Viet</text>
 <text y="222" font-size="28" fill="#94A3B8">I build</text>
 <g clip-path="url(#tick)" font-size="28">
-<text class="w w0" y="222" style="animation-delay:-0.5s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">React Native apps</tspan></text>
-<text class="w w1" y="222" style="animation-delay:2.1s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">ExpressJS services</tspan></text>
-<text class="w w2" y="222" style="animation-delay:4.7s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">data crawlers &amp; scrapers</tspan></text>
-<text class="w w3" y="222" style="animation-delay:7.3s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">Next.js platforms</tspan></text>
-<text class="w w4" y="222" style="animation-delay:9.9s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">Chromium extensions</tspan></text>
-<text class="w w5" y="222" style="animation-delay:12.5s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">fluid Reanimated UIs</tspan></text>
-<text class="w w6" y="222" style="animation-delay:15.1s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">BLE-connected products</tspan></text>
-<text class="w w7" y="222" style="animation-delay:17.7s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">AI-powered tools</tspan></text>
+<text class="w w0" y="222" style="animation-delay:-0.5s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">React Native &amp; Expo apps</tspan></text>
+<text class="w w1" y="222" style="animation-delay:2.1s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">on-device ML features</tspan></text>
+<text class="w w2" y="222" style="animation-delay:4.7s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">BLE-connected products</tspan></text>
+<text class="w w3" y="222" style="animation-delay:7.3s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">mobile release pipelines</tspan></text>
+<text class="w w4" y="222" style="animation-delay:9.9s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">fluid Reanimated UIs</tspan></text>
+<text class="w w5" y="222" style="animation-delay:12.5s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">Next.js platforms</tspan></text>
+<text class="w w6" y="222" style="animation-delay:15.1s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">Node.js &amp; FastAPI services</tspan></text>
+<text class="w w7" y="222" style="animation-delay:17.7s"><tspan fill-opacity="0">I build&#160;</tspan><tspan fill="#60A5FA">data crawlers &amp; pipelines</tspan></text>
 </g>
 </g>
 </svg>
