@@ -11,7 +11,7 @@
 <a href="https://apps.apple.com/us/developer/viet-linh-le-viet/id1837400820"><img alt="App Store" src="./assets/badges/app-store.svg" /></a>
 <a href="https://play.google.com/store/apps/developer?id=anhbanlinhle"><img alt="Google Play" src="./assets/badges/google-play.svg" /></a>
 <a href="mailto:vietlinh.dev@gmail.com"><img alt="Email" src="./assets/badges/email.svg" /></a>
-<a href="https://anhbanlinhle.work/Viet-Linh-Le-Viet-CV.pdf"><img alt="Download CV" src="./assets/badges/cv.svg" /></a>
+<a href="https://portfolio.anhbanlinhle.work/Viet-Linh-Le-Viet-CV.pdf"><img alt="Download CV" src="./assets/badges/cv.svg" /></a>
 
 </div>
 
