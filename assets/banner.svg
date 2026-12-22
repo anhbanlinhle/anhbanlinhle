@@ -34,20 +34,6 @@ text{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,ui-monospace,Menlo,Co
 <mask id="waves-mask"><rect width="1280" height="320" fill="url(#fade-x)"/></mask>
 <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0.16"/></linearGradient>
 <clipPath id="tick"><rect x="-8" y="192" width="900" height="44"/></clipPath>
-<filter id="lift" x="-60%" y="-60%" width="220%" height="220%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity="0.6"/><feDropShadow dx="0" dy="0" stdDeviation="22" flood-color="#3B82F6" flood-opacity="0.35"/></filter>
-
-<linearGradient id="lm-tile" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#151d3b"/><stop offset="1" stop-color="#0b0b10"/></linearGradient>
-<radialGradient id="lm-blue" cx="14" cy="12" r="34" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3b82f6" stop-opacity="0.6"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
-<radialGradient id="lm-violet" cx="54" cy="56" r="28" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
-<radialGradient id="lm-bent" cx="34" cy="34" r="30" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#60a5fa" stop-opacity="0.75"/><stop offset="0.6" stop-color="#8b5cf6" stop-opacity="0.35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0.2"/></radialGradient>
-<linearGradient id="lm-body" x1="12" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.5"/><stop offset="0.45" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#fff" stop-opacity="0.22"/></linearGradient>
-<linearGradient id="lm-rim" x1="12" y1="8" x2="52" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.3"/><stop offset="1" stop-color="#fff" stop-opacity="0.7"/></linearGradient>
-<g id="lm-l0" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12V46H35"/></g>
-<g id="lm-l1" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M29 18V52H47"/></g>
-<mask id="lm-body0"><use href="#lm-l0" stroke="#fff" stroke-width="7.4"/></mask>
-<mask id="lm-body1"><use href="#lm-l1" stroke="#fff" stroke-width="7.4"/></mask>
-<mask id="lm-rim0"><use href="#lm-l0" stroke="#fff" stroke-width="9"/><use href="#lm-l0" stroke="#000" stroke-width="7.4"/></mask>
-<mask id="lm-rim1"><use href="#lm-l1" stroke="#fff" stroke-width="9"/><use href="#lm-l1" stroke="#000" stroke-width="7.4"/></mask>
 </defs>
 
 <g clip-path="url(#card)">
@@ -69,28 +55,7 @@ text{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,ui-monospace,Menlo,Co
 <circle class="spin" cx="1062" cy="160" r="106" pathLength="360" stroke="#60A5FA" stroke-opacity="0.4" stroke-dasharray="1 5"/>
 <g class="spin rev"><circle cx="1062" cy="160" r="134" pathLength="360" stroke="#8B5CF6" stroke-opacity="0.35" stroke-dasharray="44 7 2 7"/><circle cx="1062" cy="26" r="3.5" fill="#22D3EE" stroke="none"/></g>
 </g>
-<g filter="url(#lift)"><g class="float"><g transform="translate(988 86) scale(2.3125)">
-<rect width="64" height="64" rx="16" fill="url(#lm-tile)"/>
-<rect width="64" height="64" rx="16" fill="url(#lm-blue)"/>
-<rect width="64" height="64" rx="16" fill="url(#lm-violet)"/>
-<rect x="0.25" y="0.25" width="63.5" height="63.5" rx="15.75" fill="none" stroke="#fff" stroke-opacity="0.14" stroke-width="0.5"/>
-<use href="#lm-l0" transform="translate(0.8 1.6)" stroke="#000" stroke-opacity="0.5" stroke-width="9"/>
-<use href="#lm-l1" transform="translate(0.8 1.6)" stroke="#000" stroke-opacity="0.5" stroke-width="9"/>
-<g>
-<rect width="64" height="64" fill="url(#lm-bent)" mask="url(#lm-body0)"/>
-<use href="#lm-l0" stroke="url(#lm-body)" stroke-width="7.4"/>
-<rect width="64" height="64" fill="url(#lm-rim)" mask="url(#lm-rim0)"/>
-<g mask="url(#lm-body0)"><use href="#lm-l0" transform="translate(-1.5 -1.5)" stroke="#fff" stroke-opacity="0.75" stroke-width="1.3"/></g>
-<g mask="url(#lm-rim0)"><use href="#lm-l0" transform="translate(0.9 0.9)" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/></g>
-</g>
-<g style="mix-blend-mode:screen">
-<rect width="64" height="64" fill="url(#lm-bent)" mask="url(#lm-body1)"/>
-<use href="#lm-l1" stroke="url(#lm-body)" stroke-width="7.4"/>
-<rect width="64" height="64" fill="url(#lm-rim)" mask="url(#lm-rim1)"/>
-<g mask="url(#lm-body1)"><use href="#lm-l1" transform="translate(-1.5 -1.5)" stroke="#fff" stroke-opacity="0.75" stroke-width="1.3"/></g>
-<g mask="url(#lm-rim1)"><use href="#lm-l1" transform="translate(0.9 0.9)" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/></g>
-</g>
-</g></g></g>
+<g class="float"><path transform="translate(976 74) scale(2.6875)" fill="#F8FAFC" d="M8.96 40.62C8.07 40.23 6.9 40.31 6.08 40.84C6.27 42.48 7.83 43.79 9.36 44.17C11.82 44.77 13.98 43.6 15.54 41.77C18.46 38.32 21.31 34.61 23.86 30.88C25.53 28.43 27.54 25.36 28.45 22.52C28.8 21.43 29.32 18.99 27.65 18.67C26.7 18.49 26.01 19.1 25.71 19.93C24.1 24.41 27.57 34.06 29.75 38.15C30.11 38.82 31.04 40.69 32.06 40.25C33.13 39.8 34.96 37.86 35.77 37.02C38.32 34.39 49.43 22.37 47.17 18.42C46.51 17.27 45.13 17.65 44.57 18.69C43.09 21.41 43.63 26.95 44.08 29.88C44.65 33.68 45.63 37.82 47.03 41.4C47.54 42.69 48.63 45.57 50.46 45.25C52.93 44.81 59.11 38.9 60.94 37.14A1.35 .67-60 0 1 61.43 38.72C59.67 40.81 57.88 42.87 56.01 44.86C54.14 46.86 49.88 51.53 46.81 50.93C44.45 50.45 43.13 46.64 42.47 44.65C40.8 39.66 39.68 33.65 39.65 28.4C39.63 23.63 40.7 17.87 44.45 14.56C46.1 13.11 48.8 12.08 50.31 14.3C52.45 17.45 49.72 23.47 48.13 26.34C45.46 31.13 41.68 35.76 37.97 39.79C36.2 41.7 32.28 46.04 29.55 46.22C27.23 46.36 25.93 43.45 25.13 41.68C23.14 37.26 21.43 31.54 21.39 26.69C21.37 22.56 22.68 17.84 26.06 15.2C28.13 13.59 31.13 13.15 32.15 16.13C34.43 22.89 23.56 37.08 19.53 42.19C18.19 43.89 16.73 45.83 15.12 47.25C12.31 49.73 8.12 51.39 4.64 49.21C.64 46.67 1.62 41.06 4.7 38.19C6.45 36.57 8.89 36.27 10.41 38.34A1.36 .68-60 0 1 8.96 40.62Z"/></g>
 
 <g transform="translate(72 0)">
 <circle class="ping" cx="6" cy="92" r="5" fill="#34D399"/>

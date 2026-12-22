@@ -17,7 +17,7 @@
 
 <br />
 
-Hi, I'm **Viet-Linh** 👋 — a **Senior Mobile Developer** who's just as comfortable on the web and the backend. For **3+ years** I've been building cross-platform apps in React Native and Expo, and I've owned apps end to end, from architecture to the App Store and Google Play: Bluetooth-connected hardware, real-time voice streaming, on-device machine learning, and signed over-the-air updates between releases.
+Hi, I'm **Viet-Linh** 👋 — a **Senior Mobile Developer** who's just as comfortable on the web and the backend. For **4+ years** I've been building cross-platform apps in React Native and Expo, and I've owned apps end to end, from architecture to the App Store and Google Play: Bluetooth-connected hardware, real-time voice streaming, on-device machine learning, and signed over-the-air updates between releases.
 
 <sub>🎓 B.Sc. Computer Science (Honors), VNU-UET &nbsp;·&nbsp; 🌏 Vietnam, GMT+7 &nbsp;·&nbsp; 🗣️ English, IELTS 7.5 &nbsp;·&nbsp; 🔁 Agile / Scrum</sub>
 
